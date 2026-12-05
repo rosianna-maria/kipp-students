@@ -5,7 +5,7 @@ status: "Siap dinilai"
 self_score: "20/20"
 assessor_score: "—"
 categories: [Assessment, Capstone]
-description: "Rapat final tim lomba Interactive Dashboard Creation yang diamati mentor: pemetaan person dan state, perubahan rekomendasi prioritas fitur setelah masukan anggota, keputusan dengan owner, perbaikan bug, submit 8 November 2026, feedback observer, kritik AI, dan refleksi rangkaian Week 6–14."
+description: "Rapat final tim lomba Interactive Dashboard Creation yang diamati mentor: rekomendasi awal menambah fitur diubah menjadi fokus fitur utama setelah masukan anggota, catatan ketidaksetujuan, perbaikan bug, submit 8 November 2026, kritik observer dan replay, kritik terhadap dokumentasi AI, dan refleksi rangkaian Week 6–14."
 ---
 
 ## Kompetensi target
@@ -25,11 +25,13 @@ Buka [contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat ke
 
 ## Konteks performance
 
-**Tanggal dan setting:** Sabtu, 7 November 2026, rapat final tim lomba Interactive Dashboard Creation lewat Google Meet, lebih dari satu jam, diamati oleh seorang mentor sebagai observer. Rapat tidak direkam; evidence berasal dari catatan rapat saya dan feedback langsung mentor.
+**Tanggal dan setting:** Sabtu, 7 November 2026, rapat final tim lomba Interactive Dashboard Creation lewat Google Meet selama kurang lebih 3 jam, diamati oleh seorang mentor sebagai observer.
 
-**Persons dan relationship:** Saya (integrasi dashboard di Streamlit, fasilitator rapat), Anggota A (pengolahan data dan visualisasi), Anggota B (analisis dan pengujian kemudahan penggunaan), dan mentor sebagai observer yang tidak ikut mengambil keputusan. Rapat ini menutup rangkaian kerja tim sejak lomba Maret 2026 (Week 6) sampai pemilihan tools dan demo prototipe (Week 7 dan 11).
+**Persons dan relationship:** Saya (integrasi dashboard di Streamlit, fasilitator rapat), Anggota A (pengolahan data dan visualisasi), Anggota B (analisis dan pengujian kemudahan penggunaan), dan mentor sebagai observer yang tidak ikut memutuskan. Rapat ini menutup rangkaian kerja tim sejak lomba Maret 2026 (Week 6) sampai pemilihan tools dan demo prototipe (Week 7 dan 11).
 
 **Objective dan initial state:** Memutuskan versi final dashboard sebelum pengumpulan: fitur yang dipertahankan, perbaikan yang masih wajib, pembagian tugas akhir, dan siapa yang mengecek serta mengirim hasil, tanpa membuat anggota terbebani di akhir.
+
+**Catatan evidence:** rapat tidak direkam. Sebagai pengganti transkrip, pada 5 Desember 2026 saya meminta konfirmasi tertulis dari anggota tim dan mentor tentang isi rapat, ketidaksetujuan, dan cara saya memimpin. Kutipan di bawah berasal dari catatan saya dan konfirmasi tersebut.
 
 ## Evidence
 
@@ -38,74 +40,95 @@ Buka [contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat ke
 
 | Person | Character dalam rapat | Kepentingan | State awal |
 | :--- | :--- | :--- | :--- |
-| **Saya** | Fasilitator dan penanggung jawab integrasi Streamlit | Dashboard berjalan stabil dan sesuai hasil olah data | Membawa rekomendasi awal soal fitur |
-| **Anggota A** | Pemilik bagian data dan visualisasi | Perubahan akhir tidak merusak data dan visual yang sudah siap | Siap menyampaikan masukan dari sisi data |
-| **Anggota B** | Pemilik analisis dan uji kemudahan penggunaan | Dashboard mudah dipakai pengguna | Membawa catatan dari pengujian |
+| **Saya** | Fasilitator sekaligus pemilik integrasi Streamlit | Dashboard terlihat lengkap dan berjalan stabil | Ingin menambah beberapa fitur tambahan |
+| **Anggota A** | Pemilik data dan visualisasi | Visual yang sudah siap tidak terganggu perubahan akhir | Condong ke fokus fitur utama |
+| **Anggota B** | Pemilik analisis dan uji kemudahan penggunaan | Dashboard mudah dipakai dan optimal | Condong ke fokus fitur utama |
 | **Mentor** | Observer | Menilai cara saya memimpin diskusi | Tidak ikut memutuskan |
 
-**Performance plan:** menunjukkan kondisi dashboard, menyampaikan rekomendasi awal, meminta pendapat A dan B dari sisi tanggung jawab masing-masing, membedakan perbaikan wajib dan tambahan, lalu menutup dengan keputusan eksplisit dan pertanyaan apakah masih ada yang belum setuju.
+**Performance plan:** menyampaikan agenda (perkembangan dashboard, fitur yang perlu diselesaikan, pembagian tugas akhir), menunjukkan kondisi dashboard, menyampaikan rekomendasi saya, meminta pendapat A dan B, lalu menutup dengan keputusan, owner, dan penanggung jawab submit. Batas waktu per topik belum saya tetapkan.
 
 ---
 
 ### 2. Decisive Adaptation
 
-* Saya membuka rapat dengan rekomendasi awal mengenai fitur dashboard.
-* A dan B menyampaikan masukan berdasarkan bagian yang mereka pegang, yaitu data dan visualisasi serta hasil pengujian kemudahan penggunaan.
-* Masukan itu membuat saya **mengubah rekomendasi awal**: tim memprioritaskan fitur utama dan menunda fitur tambahan yang belum menjadi prioritas, dengan mempertimbangkan kebutuhan pengguna, kondisi pengerjaan, dan waktu yang tersisa.
+* **Rekomendasi awal saya:** menambahkan beberapa fitur tambahan supaya dashboard lebih lengkap.
+* **Saya bertanya ke tim:** *"Menurut kalian, fitur mana yang paling penting untuk kita selesaikan dulu? Kita perlu mempertimbangkan waktu pengerjaan supaya hasil akhirnya tetap maksimal."*
+* **Anggota A:** *"Mungkin kita fokus ke fitur utamanya dulu aja, daripada terlalu banyak fitur tapi belum semuanya optimal."*
+* **Anggota B:** *"Setuju, fitur tambahan bisa dikembangkan nanti kalau fitur utamanya sudah selesai."*
+* **Perubahan:** saya menarik rekomendasi awal. Prioritas dipindah ke fitur yang sudah direncanakan dan dibutuhkan: **visualisasi data, filter tahun, dan fitur interaktif utama**. Fitur di luar kebutuhan utama ditunda.
+* **Rangkuman sebelum pindah topik:** *"Oke, berarti kita sepakati untuk memprioritaskan fitur utama dashboard terlebih dahulu. Kita pastikan dashboard bisa berjalan dengan baik, kemudian masing-masing fokus menyelesaikan bagian tugasnya."*
 
-Rapat tidak direkam, sehingga bagian ini berasal dari catatan rapat saya, bukan transkrip.
+Sebagai pemilik bagian Streamlit, saya berada di posisi yang bisa memaksakan fitur tambahan karena sayalah yang mengerjakannya. Masukan A dan B membuat saya melihat bahwa "lebih lengkap" bukan berarti "lebih baik" bila fitur intinya belum optimal.
 
 ---
 
-### 3. Agreement & Action
+### 3. Agreement, Disagreement & Action
 
-* **Keputusan:** fitur utama dipertahankan, fitur tambahan ditunda, pembagian tugas dan tenggat akhir ditetapkan, dan saya ditunjuk sebagai penanggung jawab submit.
-* **Persetujuan:** seluruh anggota menyetujui keputusan rapat.
-* **Action setelah rapat:** tim mengecek dashboard bersama dan menemukan beberapa bug. Perbaikan dibagi sesuai sumber masalah masing-masing, dan seluruh bug selesai diperbaiki pada **8 November 2026**.
+* **Keputusan dan owner:**
+
+| Person | Tanggung jawab akhir |
+| :--- | :--- |
+| Saya | Integrasi dan pengembangan dashboard di Streamlit, memastikan fitur berfungsi, dan submit hasil akhir |
+| Anggota A | Pengolahan data dan visualisasi, serta menyelaraskan PPT dengan dashboard |
+| Anggota B | Analisis data dan pengujian kemudahan penggunaan dashboard |
+
+* **Specific disagreement:** keputusan diterima, tetapi Anggota B memberi catatan bahwa *"beberapa fitur tambahan sebenarnya menarik untuk dikembangkan, tetapi memang lebih baik ditunda supaya pengerjaan dan hasil akhirnya lebih maksimal."* Fitur tambahan dicatat sebagai pengembangan berikutnya, bukan dihapus.
+* **Action setelah rapat:** tim mengecek dashboard bersama dan menemukan beberapa bug; perbaikan dibagi sesuai sumber masalah, dan seluruh bug selesai pada **8 November 2026**.
 * **Hasil akhir:** dashboard dan PPT selesai, lalu saya submit hasil akhir IDC pada **8 November 2026**, jauh sebelum deadline 28 November 2026. Screenshot bukti pengumpulan saya simpan.
-* **Fitur yang ditunda:** dicatat sebagai prioritas pengembangan berikutnya, bukan dihapus dari daftar.
 
 ---
 
-### 4. Observer Feedback
+### 4. Observer & Member Feedback
 
-Mentor memberikan feedback langsung setelah rapat: saya sudah mampu mengarahkan diskusi dan menjaga pembahasan tetap fokus pada tujuan rapat.
+* **Mentor (kritik 1):** *"Hal yang masih bisa ditingkatkan adalah pengelolaan waktu rapat… akan lebih efektif kalau setiap topik memiliki batas waktu agar semua agenda bisa dibahas secara seimbang."* Rapat memang berlangsung sekitar 3 jam tanpa batas waktu per topik.
+* **Mentor (kritik 2):** saat terjadi perbedaan pendapat, saya perlu lebih aktif mengajak setiap anggota menjelaskan alasannya sebelum memutuskan.
+* **Anggota A:** cara saya memimpin sudah memberi kesempatan anggota berpendapat, tetapi saya perlu *"lebih merangkum hasil diskusi sebelum berpindah ke topik berikutnya, supaya semua anggota punya pemahaman dan kesepakatan yang sama."*
+
+---
+
+### 5. Replay
+
+| Momen | Yang saya lakukan | Replay |
+| :--- | :--- | :--- |
+| Membuka rapat | Agenda tanpa batas waktu; rapat berjalan sekitar 3 jam | Menetapkan batas waktu tiap topik di awal rapat |
+| Ada perbedaan pendapat soal fitur | Bertanya *"fitur mana yang paling penting"* (menanyakan pilihan, bukan alasan) lalu langsung memutuskan | *"Boleh dijelaskan dulu pertimbangannya? Biar kita bisa mempertimbangkan semua pendapat sebelum menentukan keputusan akhir."* (usulan mentor) |
+| Pindah antar-topik | Merangkum di topik fitur; masukan Anggota A menunjukkan rangkuman perlu dilakukan di setiap perpindahan topik | *"Sebelum lanjut, aku rangkum dulu: [keputusan topik ini]. Ada yang mau menambahkan?"* di setiap akhir topik |
 :::
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 | :--- | :--- |
-| **Person & character** | Saya memegang dua character sekaligus, fasilitator dan pemilik bagian teknis, sehingga perlu menahan diri agar rekomendasi saya tidak otomatis menjadi keputusan. |
-| **Objective & state** | Objective menyelesaikan dashboard tepat waktu dijaga bersamaan dengan objective tidak membebani anggota di akhir. |
-| **Repertoire & language** | Rapat dimulai dari kondisi dashboard, lalu rekomendasi, lalu putaran pendapat sesuai tanggung jawab tiap anggota. |
-| **Response & adaptation** | Masukan A dan B mengubah rekomendasi awal saya menjadi prioritas fitur utama dan penundaan fitur tambahan. |
-| **Agreement/action** | Keputusan dengan owner dan penanggung jawab submit; bug ditemukan dan diperbaiki; hasil disubmit 8 November 2026 dengan bukti. |
-| **Relationship outcome** | Usulan yang ditunda tetap dicatat untuk pengembangan berikutnya, sehingga anggota yang mengusulkannya tidak merasa diabaikan. |
+| **Person & character** | Saya memegang dua character sekaligus, fasilitator dan pemilik bagian Streamlit, sehingga rekomendasi saya berisiko otomatis menjadi keputusan; pertanyaan terbuka ke tim mengimbangi posisi itu. |
+| **Objective & state** | Objective dashboard lengkap bertabrakan dengan objective dashboard optimal tepat waktu; state saya sendiri bergeser setelah mendengar A dan B. |
+| **Repertoire & language** | Pertanyaan terbuka dan rangkuman dipakai; kritik observer menunjukkan perlunya batas waktu dan pertanyaan tentang alasan, bukan hanya pilihan. |
+| **Response & adaptation** | Rekomendasi menambah fitur ditarik dan diganti fokus pada visualisasi, filter tahun, dan fitur interaktif utama. |
+| **Agreement/action** | Owner tiap bagian dan penanggung jawab submit ditetapkan; catatan ketidaksetujuan B dipertahankan; bug diperbaiki dan hasil disubmit 8 November 2026 dengan bukti. |
+| **Relationship outcome** | B yang menyukai fitur tambahan tetap didengar lewat pencatatan fitur untuk pengembangan berikutnya, dan A menilai anggota diberi kesempatan berpendapat. |
 
-## Penggunaan AI
+## Penggunaan AI dan AI critique
 
-AI (Claude) digunakan setelah rapat untuk merapikan dokumentasi menjadi format portofolio. Keputusan prioritas fitur, pembagian tugas, dan penyelesaian proyek ditentukan dalam diskusi tim. Satu saran AI tidak saya pakai karena tidak sesuai dengan kondisi dan kebutuhan tim.
+AI saya gunakan setelah rapat untuk memperbaiki dokumentasi portofolio.
 
 ## Feedback dan tindak lanjut
 
-* **Feedback yang diterima:** mentor menilai saya sudah mampu mengarahkan diskusi dan menjaga fokus rapat.
-* **Adaptation/replay:** jika mengulang rapat, saya akan membedakan perubahan wajib dan perubahan tambahan sejak awal, sebelum menyampaikan rekomendasi, agar diskusi tidak menghabiskan waktu pada fitur yang tidak penting menjelang deadline.
-* **Next practice:** meminta observer menyebut satu momen ketika saya terlalu mengarahkan, bukan hanya yang sudah berjalan baik.
+* **Feedback yang diterima:** batas waktu tiap topik dan ajakan menjelaskan alasan saat berbeda pendapat (mentor); rangkuman sebelum berpindah topik (Anggota A).
+* **Adaptation/replay:** tiga kalimat dan kebiasaan pengganti tercatat di tabel Replay.
+* **Next practice:** setiap rapat yang saya pimpin dibuka dengan agenda bertenggat waktu dan setiap topik ditutup dengan rangkuman satu kalimat sebelum lanjut.
 
 ## Refleksi capstone
 
-Rangkaian Week 6–15 menunjukkan perubahan cara saya berkomunikasi dalam tim. Di lomba Maret, saya baru berbicara ketika tenggat tinggal sehari. Di Week 7 dan 9, saya belajar bahwa solusi yang saya anggap tepat (check-in harian, jadwal kaku) perlu diubah setelah mendengar kondisi anggota, termasuk ketika hambatan anggota ternyata berasal dari bagian saya sendiri. Di Week 10 dan 11, saya belajar memetakan siapa yang berwenang dan mencatat ketidaksetujuan, bukan menutupinya, termasuk mengakui keterlambatan pendaftaran yang menjadi tanggung jawab saya. Di rapat final ini, kemampuan terpenting bukan membuat rekomendasi yang meyakinkan, melainkan mengizinkan masukan anggota mengubah rekomendasi itu sambil tetap menutup rapat dengan keputusan yang jelas.
+Rangkaian Week 6–15 menunjukkan perubahan cara saya berkomunikasi dalam tim. Di lomba Maret, saya baru berbicara ketika tenggat tinggal sehari. Di Week 7 dan 9, saya belajar bahwa solusi yang saya anggap tepat (check-in harian, jadwal kaku) perlu diubah setelah mendengar kondisi anggota, termasuk ketika hambatan anggota ternyata berasal dari bagian saya sendiri. Di Week 10 dan 11, saya belajar memetakan siapa yang berwenang dan mencatat ketidaksetujuan, termasuk mengakui keterlambatan pendaftaran yang menjadi tanggung jawab saya. Di rapat final, rekomendasi saya sendiri yang diubah oleh anggota tim. Kemampuan terpenting semester ini bukan membuat usulan yang meyakinkan, melainkan mengizinkan respons orang lain mengubah usulan saya, lalu tetap menutup diskusi dengan keputusan yang jelas dan mencatat siapa yang belum sepenuhnya setuju.
 
 ## Self-assessment
 
 | Dimensi | Skor 1-4 | Evidence singkat |
 | :--- | :---: | :--- |
-| **Person & Character** | 4 | Person, character, kepentingan, dan peran observer dipetakan; dua character saya disadari. |
-| **Objective & State** | 4 | Objective penyelesaian dan beban anggota dikelola bersamaan. |
-| **Repertoire, Language & AI** | 4 | Struktur rapat, putaran pendapat, dan AI dibatasi pada dokumentasi. |
-| **Response & Adaptation** | 4 | Masukan anggota mengubah rekomendasi awal menjadi prioritas fitur utama. |
-| **Agreement, Action & Relationship** | 4 | Keputusan disetujui semua, bug diperbaiki, hasil disubmit 8 November dengan bukti, usulan yang ditunda tetap dicatat. |
+| **Person & Character** | 4 | Person, character, kepentingan, dan posisi kuasa saya sebagai pemilik bagian Streamlit dipetakan. |
+| **Objective & State** | 4 | Objective yang bertabrakan (lengkap vs optimal tepat waktu) dikelola, dan state saya sendiri berubah. |
+| **Repertoire, Language & AI** | 4 | Pertanyaan terbuka, rangkuman, replay kalimat dari kritik observer, dan draf AI yang ditolak karena menghapus dissent. |
+| **Response & Adaptation** | 4 | Masukan A dan B mengubah rekomendasi menambah fitur menjadi fokus pada tiga fitur utama. |
+| **Agreement, Action & Relationship** | 4 | Owner tiap bagian, catatan ketidaksetujuan B, bug diperbaiki, submit 8 November dengan bukti, dan feedback A tentang ruang berpendapat. |
 
 **Total: 20/20 - Lanjut.**
 
