@@ -1,0 +1,64 @@
+---
+title: "Dari Jawaban ke Pemahaman: AI sebagai Penanya untuk Belajar Probabilitas Bersyarat"
+subtitle: "Paper UAS KIPP — Tema: Problem Akademik"
+author: "Rosianna Maria Aviv Silalahi — 18225083 (Tim 01, KIPP Triune Academic Commons)"
+date: "2026-12-07"
+format:
+  html:
+    toc: false
+    number-sections: true
+    lang: id
+---
+
+**Abstrak.** Mahasiswa semakin sering memakai chatbot untuk menyelesaikan soal, tetapi jawaban yang cepat dapat menimbulkan rasa paham semu. Paper ini membahas problem akademik tersebut melalui satu konsep yang kesalahannya mudah diamati, yaitu probabilitas bersyarat dan Teorema Bayes. Tim 01–02 KIPP Triune Academic Commons merancang alur belajar yang memaksa pengguna mencoba sendiri dengan tabel 2×2, lalu memakai AI sebagai penanya (*Socratic AI Tutor*), bukan pemberi jawaban. Uji pada empat mahasiswa yang belum belajar probabilitas menunjukkan rata-rata skor naik dari 3 menjadi 7,5 dari 10 dengan *normalized gain* rata-rata 0,64, tetapi hanya dua dari empat peserta memenuhi seluruh kriteria dan kemampuan mengenali kesalahan chatbot tetap rendah. Hasil ini mendukung AI sebagai penanya, sekaligus menunjukkan bahwa kemampuan memeriksa jawaban AI perlu dilatih secara eksplisit.
+
+# Problem akademik
+
+Chatbot umum dapat memberi angka akhir dalam hitungan detik. Bagi mahasiswa, ini praktis, tetapi berisiko: jawaban diterima tanpa proses, lalu mahasiswa merasa sudah paham padahal belum mampu menyelesaikan soal serupa sendiri. Belajar yang efektif justru menuntut usaha mengingat dan menjelaskan dengan bahasa sendiri (Roediger & Karpicke, 2006), dan langkah itulah yang dilewati ketika jawaban diambil langsung dari AI.
+
+Probabilitas bersyarat dipilih karena miskonsepsinya jelas dan dapat diukur. Dua kesalahan yang paling sering adalah tertukarnya P(sakit | positif) dengan P(positif | sakit), dan pengabaian prevalensi atau *base rate* (Bar-Hillel, 1980). Contohnya, tes yang mendeteksi 90% orang sakit sering dibaca sebagai "hasil positif berarti 90% sakit", padahal dengan prevalensi 3% dan positif palsu 10%, peluang sebenarnya hanya sekitar 22%. Kesalahan yang sama juga muncul dalam jawaban chatbot, sehingga konsep ini relevan untuk menguji apakah mahasiswa bisa memeriksa AI, bukan sekadar memakainya.
+
+Wawancara singkat dengan tiga responden (R01–R03) pada 6 Desember 2026 menguatkan masalah ini: responden cenderung membaca persentase dari suatu sistem sebagai peluang kejadian secara langsung dan merasa membutuhkan contoh konkret.
+
+# Pendekatan
+
+Tim membandingkan tiga rute belajar: belajar mandiri dengan tabel 2×2 (R1), bertanya langsung ke chatbot (R2), dan tutor AI yang bertanya bertahap (R3). R2 ditolak karena bertentangan dengan tujuan kemandirian. Rute yang dipilih adalah R3 dengan langkah R1 tetap wajib: pengguna mencoba tabel 2×2 sendiri, memakai *Socratic AI Tutor* (P-L01) saat macet, lalu pemahamannya diperiksa dengan penguji miskonsepsi (P-L02). P-L01 dibatasi hanya memberi satu tanggapan dan satu pertanyaan per giliran, tanpa jawaban akhir. Kedua prompt kemudian digabung menjadi *Learning Agent* dengan Mode Tutor dan Mode Penguji, mengikuti siklus PUDAL (*Perceive, Understand, Decide, Act, Learn*).
+
+# Metode uji
+
+Uji dilakukan pada 6 Desember 2026 kepada empat mahasiswa di luar Tim 01–02 (U01–U04) yang belum pernah belajar probabilitas dan statistika. Setiap peserta mengerjakan pre-test 15 menit tanpa AI, belajar sekitar 40 menit dengan versi ringkas Learning Path memakai P-L01 v0.4 di Gemini versi web, lalu mengerjakan post-test 15 menit tanpa AI. Form A dan B paralel dengan angka berbeda, dan urutannya ditukar antarpeserta. Lima soal dinilai 0–2 (total 10): pemahaman (S1), akurasi hitung (S2), pengaruh prevalensi (S3), mengenali kesalahan chatbot (S4), dan transfer ke kasus baru (S5). Kriteria keberhasilan ditetapkan sebelum uji: post-test ≥ 8, S5 bernilai 2, dan *normalized gain* g = (post − pre)/(10 − pre) ≥ 0,5 (Hake, 1998). Sebelumnya, pilot pada lima orang (P01–P05) dipakai untuk memeriksa waktu dan kejelasan soal.
+
+# Hasil
+
+| Ukuran | Pre-test | Post-test | Target |
+|---|:---:|:---:|:---:|
+| Skor total (0–10) | 3,0 | 7,5 | ≥ 8 (tercapai 2 dari 4) |
+| S5 transfer (0–2) | 0,25 | 1,50 | 2 (tercapai 2 dari 4) |
+| S4 mengenali kesalahan chatbot (0–2) | 0,25 | 0,75 | 2 (tercapai 0 dari 4) |
+| *Normalized gain* | – | 0,64 | ≥ 0,5 (tercapai 4 dari 4) |
+
+Semua peserta belajar tanpa bantuan fasilitator. Skor S3 naik dari rata-rata 1,0 menjadi 2,0, artinya seluruh peserta akhirnya memahami pengaruh prevalensi. Namun hanya dua dari empat peserta yang memenuhi semua kriteria, dan S4 menjadi bagian terlemah: satu peserta bahkan mengerjakannya asal-asalan agar waktu cukup untuk soal lain.
+
+# Pembahasan dan keterbatasan
+
+Kenaikan skor dan gain yang merata menunjukkan bahwa AI yang bertanya, digabung dengan latihan tabel manual, dapat membantu mahasiswa membangun pemahaman sendiri. Namun hasil S4 menunjukkan bahwa *mampu menghitung* belum sama dengan *mampu memeriksa jawaban AI*. Kemampuan kedua ini perlu dilatih secara eksplisit, misalnya dengan latihan menilai jawaban chatbot yang keliru di dalam materi skill.
+
+Ada juga pelajaran proses. Pilot sudah menunjukkan bahwa soal 4 paling membingungkan, tetapi karena keterbatasan waktu, soal itu tidak direvisi sebelum uji, dan masalah yang sama muncul lagi. Temuan uji kecil seharusnya segera ditindaklanjuti sebelum uji utama.
+
+Keterbatasan penelitian ini cukup besar: hanya empat peserta, satu konsep, satu sesi, tanpa kelompok pembanding. Form A dan B setara tetapi tidak identik, dan perilaku chatbot dapat berubah antarwaktu. Karena itu hasil ini tidak dapat digeneralisasi dan hanya menjadi bukti awal.
+
+# Kesimpulan
+
+Problem akademik yang dibahas paper ini adalah penggunaan AI yang menggantikan proses berpikir mahasiswa. Uji kecil menunjukkan bahwa mengubah peran AI dari pemberi jawaban menjadi penanya dapat meningkatkan pemahaman probabilitas bersyarat (rata-rata 3 → 7,5; g = 0,64). Meski begitu, kemampuan mengenali kesalahan AI belum tumbuh dengan sendirinya. Langkah berikutnya adalah merevisi soal S4, menambah latihan memeriksa jawaban AI, lalu menguji ulang pada peserta baru.
+
+**Deklarasi AI.** Claude (Anthropic) membantu menyusun draf instrumen, rubrik, dan naskah paper ini. Seluruh angka dihitung ulang dari data sesi uji, dan klaim disesuaikan dengan hasil yang benar-benar diperoleh. Gemini (versi web) dipakai sebagai tutor dalam sesi uji.
+
+# Referensi {.unnumbered}
+
+Bar-Hillel, M. (1980). The base-rate fallacy in probability judgments. *Acta Psychologica, 44*(3), 211–233.
+
+Hake, R. R. (1998). Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses. *American Journal of Physics, 66*(1), 64–74. https://doi.org/10.1119/1.18809
+
+Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255.
+
+Tim 01–02 KIPP Triune Academic Commons. (2026). *C-L01 Mengukur peningkatan pemahaman satu konsep* [Case study]. https://github.com/azral1962/kipp-triune-academic-commons/pull/61
