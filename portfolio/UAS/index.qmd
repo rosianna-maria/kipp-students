@@ -1,6 +1,6 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Draft"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
@@ -17,6 +17,6 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
 - [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
