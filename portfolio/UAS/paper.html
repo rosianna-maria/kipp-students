@@ -271,7 +271,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Dari Jawaban ke Pemahaman: AI sebagai Penanya untuk Belajar Probabilitas Bersyarat</h1>
-<p class="subtitle lead">Paper UAS KIPP — Tema: Problem Akademik</p>
+<p class="subtitle lead">Paper UAS KIPP — Pesan TAIDA dengan Tema Problem Akademik</p>
 </div>
 
 
@@ -300,36 +300,106 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>Abstrak.</strong> Mahasiswa semakin sering memakai chatbot untuk menyelesaikan soal, tetapi jawaban yang cepat dapat menimbulkan rasa paham semu. Paper ini membahas problem akademik tersebut melalui satu konsep yang kesalahannya mudah diamati, yaitu probabilitas bersyarat dan Teorema Bayes. Tim 01–02 KIPP Triune Academic Commons merancang alur belajar yang memaksa pengguna mencoba sendiri dengan tabel 2×2, lalu memakai AI sebagai penanya (<em>Socratic AI Tutor</em>), bukan pemberi jawaban. Uji pada empat mahasiswa yang belum belajar probabilitas menunjukkan rata-rata skor naik dari 3 menjadi 7,5 dari 10 dengan <em>normalized gain</em> rata-rata 0,64, tetapi hanya dua dari empat peserta memenuhi seluruh kriteria dan kemampuan mengenali kesalahan chatbot tetap rendah. Hasil ini mendukung AI sebagai penanya, sekaligus menunjukkan bahwa kemampuan memeriksa jawaban AI perlu dilatih secara eksplisit.</p>
-<section id="problem-akademik" class="level1" data-number="1">
-<h1 data-number="1"><span class="header-section-number">1</span> Problem akademik</h1>
-<p>Chatbot umum dapat memberi angka akhir dalam hitungan detik. Bagi mahasiswa, ini praktis, tetapi berisiko: jawaban diterima tanpa proses, lalu mahasiswa merasa sudah paham padahal belum mampu menyelesaikan soal serupa sendiri. Belajar yang efektif justru menuntut usaha mengingat dan menjelaskan dengan bahasa sendiri (Roediger &amp; Karpicke, 2006), dan langkah itulah yang dilewati ketika jawaban diambil langsung dari AI.</p>
-<p>Probabilitas bersyarat dipilih karena miskonsepsinya jelas dan dapat diukur. Dua kesalahan yang paling sering adalah tertukarnya P(sakit | positif) dengan P(positif | sakit), dan pengabaian prevalensi atau <em>base rate</em> (Bar-Hillel, 1980). Contohnya, tes yang mendeteksi 90% orang sakit sering dibaca sebagai “hasil positif berarti 90% sakit”, padahal dengan prevalensi 3% dan positif palsu 10%, peluang sebenarnya hanya sekitar 22%. Kesalahan yang sama juga muncul dalam jawaban chatbot, sehingga konsep ini relevan untuk menguji apakah mahasiswa bisa memeriksa AI, bukan sekadar memakainya.</p>
-<p>Wawancara singkat dengan tiga responden (R01–R03) pada 6 Desember 2026 menguatkan masalah ini: responden cenderung membaca persentase dari suatu sistem sebagai peluang kejadian secara langsung dan merasa membutuhkan contoh konkret.</p>
+<p><strong>Abstrak.</strong> Paper ini adalah pesan TAIDA (<em>Target → Attention → Interest → Desire → Action</em>) tentang satu problem akademik: mahasiswa menerima jawaban chatbot tanpa mampu memeriksanya, sehingga merasa paham padahal belum. Target pesan adalah mahasiswa tingkat 1–2 yang belajar mandiri dengan chatbot. Perhatian dibangun dari bukti pre-test, minat dari mekanisme AI sebagai penanya beserta hasil ujinya, keinginan dari perbandingan keadaan awal dan keadaan yang dituju, dan tindakan dari tiga langkah yang menjawab hambatan pembaca. Bukti berasal dari uji Tim 01–02 KIPP Triune Academic Commons pada empat mahasiswa yang belum belajar probabilitas: skor rata-rata naik dari 3 menjadi 7,5 dari 10 (<em>normalized gain</em> 0,64), tetapi hanya dua dari empat memenuhi semua kriteria dan kemampuan mengenali kesalahan chatbot tetap rendah.</p>
+<section id="target-siapa-yang-mengalami-dan-bisa-bertindak" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Target: siapa yang mengalami dan bisa bertindak</h1>
+<p><strong>Person:</strong> mahasiswa S1 tingkat 1–2 yang belum pernah belajar probabilitas dan statistika secara formal. <strong>Character:</strong> pembelajar mandiri yang memakai chatbot karena cepat. <strong>Situasi:</strong> sedang mengerjakan soal atau tugas sendiri, tanpa dosen atau asisten di dekatnya, sehingga jawaban chatbot sering menjadi rujukan terakhir.</p>
+<p>Target ini dipilih karena merekalah yang mengalami masalahnya sekaligus satu-satunya pihak yang dapat mengubah cara belajarnya sendiri. Pembaca kedua adalah asisten atau tutor sebaya yang dapat memakai ulang alur dan instrumen ini untuk konsep lain.</p>
+<p>Karakter target diambil dari data. Wawancara dengan tiga responden (R01–R03) pada 6 Desember 2026 menunjukkan bahwa mereka cenderung membaca persentase dari suatu sistem sebagai peluang kejadian secara langsung dan merasa butuh contoh konkret.</p>
 </section>
-<section id="pendekatan" class="level1" data-number="2">
-<h1 data-number="2"><span class="header-section-number">2</span> Pendekatan</h1>
-<p>Tim membandingkan tiga rute belajar: belajar mandiri dengan tabel 2×2 (R1), bertanya langsung ke chatbot (R2), dan tutor AI yang bertanya bertahap (R3). R2 ditolak karena bertentangan dengan tujuan kemandirian. Rute yang dipilih adalah R3 dengan langkah R1 tetap wajib: pengguna mencoba tabel 2×2 sendiri, memakai <em>Socratic AI Tutor</em> (P-L01) saat macet, lalu pemahamannya diperiksa dengan penguji miskonsepsi (P-L02). P-L01 dibatasi hanya memberi satu tanggapan dan satu pertanyaan per giliran, tanpa jawaban akhir. Kedua prompt kemudian digabung menjadi <em>Learning Agent</em> dengan Mode Tutor dan Mode Penguji, mengikuti siklus PUDAL (<em>Perceive, Understand, Decide, Act, Learn</em>).</p>
+<section id="attention-masalah-yang-relevan-bagi-pembaca" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Attention: masalah yang relevan bagi pembaca</h1>
+<blockquote class="blockquote">
+<p>Sebuah tes mendeteksi <strong>90%</strong> orang yang benar-benar sakit. Andi dites dan hasilnya positif. Berapa peluang Andi benar-benar sakit?</p>
+</blockquote>
+<p>Jawaban yang paling sering muncul adalah 90%. Jika prevalensi penyakit 3% dan tes keliru positif pada 10% orang sehat, jawabannya hanya <strong>sekitar 22%</strong>: dari 1.000 orang, 27 orang sakit terdeteksi positif, tetapi 97 orang sehat juga positif, sehingga 27/124 ≈ 21,8%.</p>
+<p>Masalah ini bukan dugaan. Pada pre-test empat peserta (U01–U04), rata-rata skor hanya <strong>3 dari 10</strong>, dan skor mengenali kesalahan chatbot (S4) serta menerapkan konsep pada kasus baru (S5) masing-masing hanya <strong>0,25 dari 2</strong>. Dua miskonsepsi yang muncul adalah tertukarnya P(positif | sakit) dengan P(sakit | positif) dan pengabaian prevalensi atau <em>base rate</em> (Bar-Hillel, 1980). Mahasiswa dengan miskonsepsi ini tidak akan bisa mengenali jawaban chatbot yang keliru dengan cara yang sama.</p>
+<p>Inilah problem akademiknya: ketika jawaban diambil langsung dari AI, langkah yang paling membangun pemahaman, yaitu mencoba mengingat dan menjelaskan dengan bahasa sendiri (Roediger &amp; Karpicke, 2006), justru terlewati.</p>
 </section>
-<section id="metode-uji" class="level1" data-number="3">
-<h1 data-number="3"><span class="header-section-number">3</span> Metode uji</h1>
-<p>Uji dilakukan pada 6 Desember 2026 kepada empat mahasiswa di luar Tim 01–02 (U01–U04) yang belum pernah belajar probabilitas dan statistika. Setiap peserta mengerjakan pre-test 15 menit tanpa AI, belajar sekitar 40 menit dengan versi ringkas Learning Path memakai P-L01 v0.4 di Gemini versi web, lalu mengerjakan post-test 15 menit tanpa AI. Form A dan B paralel dengan angka berbeda, dan urutannya ditukar antarpeserta. Lima soal dinilai 0–2 (total 10): pemahaman (S1), akurasi hitung (S2), pengaruh prevalensi (S3), mengenali kesalahan chatbot (S4), dan transfer ke kasus baru (S5). Kriteria keberhasilan ditetapkan sebelum uji: post-test ≥ 8, S5 bernilai 2, dan <em>normalized gain</em> g = (post − pre)/(10 − pre) ≥ 0,5 (Hake, 1998). Sebelumnya, pilot pada lima orang (P01–P05) dipakai untuk memeriksa waktu dan kejelasan soal.</p>
-</section>
-<section id="hasil" class="level1" data-number="4">
-<h1 data-number="4"><span class="header-section-number">4</span> Hasil</h1>
+<section id="interest-mekanisme-solusi-dan-buktinya" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Interest: mekanisme solusi dan buktinya</h1>
+<p>Tim 01–02 membandingkan tiga rute: mencoba sendiri dengan tabel 2×2 (R1), bertanya langsung ke chatbot (R2), dan tutor AI yang bertanya bertahap (R3). R2 ditolak karena menghasilkan paham semu. Rute yang dipilih adalah R3 dengan R1 tetap wajib: pengguna mencoba tabel 2×2 sendiri, memanggil <em>Socratic AI Tutor</em> (P-L01) hanya saat macet, lalu memeriksa pemahaman dengan penguji miskonsepsi (P-L02). Keduanya digabung menjadi <em>Learning Agent</em>, mengikuti siklus PUDAL (<em>Perceive, Understand, Decide, Act, Learn</em>).</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 16%">
-<col style="width: 27%">
-<col style="width: 27%">
-<col style="width: 27%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
+<th>Problem</th>
+<th>Mechanism</th>
+<th>Benefit</th>
+<th>Value bagi pembaca</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jawaban diambil tanpa proses</td>
+<td>Tabel 2×2 dikerjakan sendiri sebelum memakai AI</td>
+<td>Penyebut yang benar terlihat</td>
+<td>Paham alasan, bukan hafal angka</td>
+</tr>
+<tr class="even">
+<td>Chatbot langsung memberi angka</td>
+<td>Tutor hanya memberi satu tanggapan dan satu pertanyaan per giliran, tanpa jawaban akhir</td>
+<td>Pengguna tetap yang menghitung</td>
+<td>Kemampuan bertahan saat AI tidak ada</td>
+</tr>
+<tr class="odd">
+<td>Merasa paham padahal belum</td>
+<td>Mode Penguji memeriksa jawaban dan menandai dugaan miskonsepsi</td>
+<td>Salah paham terdeteksi lebih awal</td>
+<td>Bisa mempertanggungjawabkan jawaban sendiri</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bukti.</strong> Uji dilakukan pada 6 Desember 2026 kepada empat mahasiswa di luar Tim 01–02. Setiap peserta mengerjakan pre-test 15 menit tanpa AI, belajar sekitar 40 menit dengan P-L01 v0.4 di Gemini versi web, lalu post-test 15 menit tanpa AI pada form paralel (urutan form ditukar antarpeserta). Semua peserta belajar tanpa bantuan fasilitator. Skor rata-rata naik dari <strong>3 menjadi 7,5</strong>, dan pemahaman pengaruh prevalensi (S3) naik dari 1,0 menjadi 2,0 pada semua peserta.</p>
+<p><strong>Keberatan yang diantisipasi:</strong> <em>“Bukankah lebih cepat langsung bertanya?”</em> Lebih cepat, tetapi hasil uji menunjukkan pemahaman justru terbangun ketika pengguna dipaksa menghitung sendiri.</p>
+</section>
+<section id="desire-dari-keadaan-sekarang-ke-keadaan-yang-dituju" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Desire: dari keadaan sekarang ke keadaan yang dituju</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Keadaan sekarang</th>
+<th>Keadaan yang dituju</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pemahaman</td>
+<td>Tidak dapat membedakan P(sakit | positif) dan P(positif | sakit); rata-rata 3/10</td>
+<td>Dapat menghitung posterior dengan tabel populasi; skor ≥ 8/10</td>
+</tr>
+<tr class="even">
+<td>Kemandirian</td>
+<td>Bergantung pada angka dari chatbot</td>
+<td>Menyelesaikan soal transfer tanpa AI (S5 = 2)</td>
+</tr>
+<tr class="odd">
+<td>Sikap terhadap AI</td>
+<td>Menerima jawaban AI apa adanya</td>
+<td>Mampu menunjuk letak kesalahan jawaban AI (S4 = 2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rantai nilai (sebagai hipotesis):</strong> tabel 2×2 dan tutor penanya → pengguna menghitung sendiri → kesalahan terlihat dan diperbaiki → pengguna dapat mempertanggungjawabkan jawabannya → AI menjadi teman berpikir, bukan pengganti berpikir.</p>
+<p><strong>Ambang bukti</strong> ditetapkan sebelum uji: post-test ≥ 8, S5 bernilai 2, dan <em>normalized gain</em> g = (post − pre)/(10 − pre) ≥ 0,5 (Hake, 1998).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
 <th>Ukuran</th>
-<th style="text-align: center;">Pre-test</th>
-<th style="text-align: center;">Post-test</th>
-<th style="text-align: center;">Target</th>
+<th style="text-align: center;">Pre</th>
+<th style="text-align: center;">Post</th>
+<th style="text-align: center;">Tercapai</th>
 </tr>
 </thead>
 <tbody>
@@ -337,39 +407,66 @@ ul.task-list li input[type="checkbox"] {
 <td>Skor total (0–10)</td>
 <td style="text-align: center;">3,0</td>
 <td style="text-align: center;">7,5</td>
-<td style="text-align: center;">≥ 8 (tercapai 2 dari 4)</td>
+<td style="text-align: center;">2 dari 4</td>
 </tr>
 <tr class="even">
-<td>S5 transfer (0–2)</td>
+<td>Transfer S5 (0–2)</td>
 <td style="text-align: center;">0,25</td>
 <td style="text-align: center;">1,50</td>
-<td style="text-align: center;">2 (tercapai 2 dari 4)</td>
+<td style="text-align: center;">2 dari 4</td>
 </tr>
 <tr class="odd">
-<td>S4 mengenali kesalahan chatbot (0–2)</td>
+<td>Mengenali kesalahan chatbot S4 (0–2)</td>
 <td style="text-align: center;">0,25</td>
 <td style="text-align: center;">0,75</td>
-<td style="text-align: center;">2 (tercapai 0 dari 4)</td>
+<td style="text-align: center;">0 dari 4</td>
 </tr>
 <tr class="even">
 <td><em>Normalized gain</em></td>
 <td style="text-align: center;">–</td>
 <td style="text-align: center;">0,64</td>
-<td style="text-align: center;">≥ 0,5 (tercapai 4 dari 4)</td>
+<td style="text-align: center;">4 dari 4</td>
 </tr>
 </tbody>
 </table>
-<p>Semua peserta belajar tanpa bantuan fasilitator. Skor S3 naik dari rata-rata 1,0 menjadi 2,0, artinya seluruh peserta akhirnya memahami pengaruh prevalensi. Namun hanya dua dari empat peserta yang memenuhi semua kriteria, dan S4 menjadi bagian terlemah: satu peserta bahkan mengerjakannya asal-asalan agar waktu cukup untuk soal lain.</p>
+<p><strong>Risiko dan batas.</strong> Bagian pertama dari rantai nilai terbukti: semua peserta mencapai gain minimal 0,5. Bagian terakhir belum: hanya dua dari empat memenuhi semua kriteria, dan tidak ada peserta yang mencapai S4 = 2. <strong>Bisa menghitung belum sama dengan bisa memeriksa jawaban AI.</strong> Tim juga mencatat kekurangan prosesnya: pilot pada lima orang sudah menandai soal 4 sebagai yang paling membingungkan, tetapi soal itu tidak direvisi sebelum uji. Uji ini kecil (4 peserta, 1 konsep, 1 sesi, tanpa kelompok pembanding), sehingga hasilnya adalah bukti awal, bukan jaminan.</p>
 </section>
-<section id="pembahasan-dan-keterbatasan" class="level1" data-number="5">
-<h1 data-number="5"><span class="header-section-number">5</span> Pembahasan dan keterbatasan</h1>
-<p>Kenaikan skor dan gain yang merata menunjukkan bahwa AI yang bertanya, digabung dengan latihan tabel manual, dapat membantu mahasiswa membangun pemahaman sendiri. Namun hasil S4 menunjukkan bahwa <em>mampu menghitung</em> belum sama dengan <em>mampu memeriksa jawaban AI</em>. Kemampuan kedua ini perlu dilatih secara eksplisit, misalnya dengan latihan menilai jawaban chatbot yang keliru di dalam materi skill.</p>
-<p>Ada juga pelajaran proses. Pilot sudah menunjukkan bahwa soal 4 paling membingungkan, tetapi karena keterbatasan waktu, soal itu tidak direvisi sebelum uji, dan masalah yang sama muncul lagi. Temuan uji kecil seharusnya segera ditindaklanjuti sebelum uji utama.</p>
-<p>Keterbatasan penelitian ini cukup besar: hanya empat peserta, satu konsep, satu sesi, tanpa kelompok pembanding. Form A dan B setara tetapi tidak identik, dan perilaku chatbot dapat berubah antarwaktu. Karena itu hasil ini tidak dapat digeneralisasi dan hanya menjadi bukti awal.</p>
-</section>
-<section id="kesimpulan" class="level1" data-number="6">
-<h1 data-number="6"><span class="header-section-number">6</span> Kesimpulan</h1>
-<p>Problem akademik yang dibahas paper ini adalah penggunaan AI yang menggantikan proses berpikir mahasiswa. Uji kecil menunjukkan bahwa mengubah peran AI dari pemberi jawaban menjadi penanya dapat meningkatkan pemahaman probabilitas bersyarat (rata-rata 3 → 7,5; g = 0,64). Meski begitu, kemampuan mengenali kesalahan AI belum tumbuh dengan sendirinya. Langkah berikutnya adalah merevisi soal S4, menambah latihan memeriksa jawaban AI, lalu menguji ulang pada peserta baru.</p>
+<section id="action-hambatan-kesepakatan-dan-langkah" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Action: hambatan, kesepakatan, dan langkah</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hambatan pembaca</th>
+<th>Jawaban dalam tindakan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Waktu:</strong> mencoba sendiri terasa lebih lama</td>
+<td>Satu soal dulu, sekitar 15 menit, sebelum membuka AI</td>
+</tr>
+<tr class="even">
+<td><strong>Usaha:</strong> macet saat mencoba sendiri</td>
+<td>Tutor dipanggil tepat saat macet, dengan menyertakan upaya</td>
+</tr>
+<tr class="odd">
+<td><strong>Risiko:</strong> AI bisa salah</td>
+<td>Uji akhir tanpa AI dan periksa satu jawaban chatbot</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tiga langkah untuk pembaca:</strong></p>
+<ol type="1">
+<li><strong>Coba dulu tanpa AI.</strong> Kerjakan soal Andi dengan tabel 2×2 (sakit/sehat × positif/negatif).</li>
+<li><strong>Pakai AI sebagai penanya.</strong> Saat macet, kirim upayamu ke <em>Learning Agent</em> tema 01 dan mintalah pertanyaan, bukan jawaban.</li>
+<li><strong>Uji dirimu sendiri.</strong> Kerjakan soal baru tanpa AI, lalu periksa satu jawaban chatbot: apakah ia menukar kondisi atau mengabaikan prevalensi?</li>
+</ol>
+<p><strong>Langkah tim (review):</strong> Tim 01–02 merevisi soal S4 dan menambah latihan memeriksa jawaban AI di materi skill, lalu menguji ulang pada 1–2 peserta baru sebelum status C-L01 diubah menjadi <em>reviewed</em>. Jika peserta tetap gagal pada soal hitung setelah sesi belajar, tim kembali ke tahap <em>Understand/Decide</em> untuk memeriksa penjelasan dan urutan materi, bukan langsung mengulang tes.</p>
+<p><strong>Peran II, CI, dan AI.</strong> Kecerdasan individu terlihat dari tiap anggota yang menyusun artefak dan menilai jawaban dengan rubrik; kecerdasan kolektif dari Tim 01–02 yang menyepakati konsep, kriteria, dan rute sebelum uji; AI membantu draf dan menjadi tutor, sementara semua angka dan keputusan diperiksa manusia.</p>
 <p><strong>Deklarasi AI.</strong> Claude (Anthropic) membantu menyusun draf instrumen, rubrik, dan naskah paper ini. Seluruh angka dihitung ulang dari data sesi uji, dan klaim disesuaikan dengan hasil yang benar-benar diperoleh. Gemini (versi web) dipakai sebagai tutor dalam sesi uji.</p>
 </section>
 <section id="referensi" class="level1 unnumbered">
