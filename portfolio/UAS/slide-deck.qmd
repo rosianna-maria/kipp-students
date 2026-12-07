@@ -1,6 +1,6 @@
 ---
 title: "Dari Jawaban ke Pemahaman"
-subtitle: "AI sebagai penanya untuk belajar probabilitas bersyarat — Problem Akademik"
+subtitle: "Pesan TAIDA — Problem Akademik: AI sebagai penanya untuk belajar probabilitas bersyarat"
 author: "Rosianna Maria Aviv Silalahi — 18225083 · Tim 01, KIPP Triune Academic Commons"
 date: "2026-12-07"
 format:
@@ -13,88 +13,81 @@ format:
     lang: id
 ---
 
-## Masalahnya: jawaban cepat, paham semu
+## T — Target: siapa yang mengalami dan bisa bertindak
+
+| | |
+|---|---|
+| **Person** | Mahasiswa tingkat 1–2 yang belum belajar probstat |
+| **Character** | Pembelajar mandiri yang memakai chatbot karena cepat |
+| **Situasi** | Mengerjakan soal sendiri, jawaban chatbot jadi rujukan terakhir |
+
+Wawancara R01–R03 (6 Des 2026): persentase dari sistem dibaca langsung sebagai peluang.
+
+::: {.notes}
+(0:00–0:45) Sebut siapa pendengarnya, dalam situasi apa, dan kenapa mereka yang bisa mengubah cara belajarnya sendiri. Data dari wawancara, bukan asumsi.
+:::
+
+## A — Attention: berapa peluang Andi sakit?
 
 Tes mendeteksi **90%** orang sakit. Andi positif.
 
-Berapa peluang Andi benar-benar sakit?
+. . .
+
+**Sekitar 22%**, bukan 90%. (27 sakit positif + 97 sehat positif → 27/124)
 
 . . .
 
-**Sekitar 22%**, bukan 90% (prevalensi 3%, positif palsu 10%).
+Pre-test kami: rata-rata **3 dari 10**; mengenali kesalahan chatbot **0,25 dari 2**
 
-Chatbot sering ikut menjawab 90%, dan mahasiswa menerimanya.
-
-::: {.notes}
-(0:00–0:40) Attention. Buka dengan pertanyaan, beri jeda 3 detik, lalu tunjukkan jawabannya. Tekankan: masalah akademiknya bukan kurang rumus, tetapi menerima jawaban tanpa bisa memeriksanya.
-:::
-
-## Siapa yang mengalaminya
-
-- Mahasiswa tingkat 1–2 yang **belum belajar probstat**
-- Pre-test: rata-rata **3 dari 10**
-- Mengenali kesalahan chatbot (S4): **0,25 dari 2**
-- Wawancara R01–R03: persentase dari sistem dibaca langsung sebagai peluang
-
-Dua miskonsepsi: **kondisi tertukar** dan **prevalensi diabaikan**
+**Problem akademik:** jawaban diambil dari AI, proses berpikirnya terlewat.
 
 ::: {.notes}
-(0:40–1:20) Target. Sebut sasaran: setelah belajar, mahasiswa bisa menghitung sendiri dan mengenali jawaban AI yang keliru.
+(0:45–1:30) Ajukan pertanyaan, jeda 3 detik, tunjukkan jawaban. Lalu tunjukkan bahwa ini nyata di data pre-test, sehingga relevan bagi pendengar.
 :::
 
-## Solusi: AI sebagai penanya, bukan pemberi jawaban
+## I — Interest: AI sebagai penanya, bukan pemberi jawaban
 
-| Rute | Keputusan |
+| Problem | Mechanism | Value |
+|---|---|---|
+| Jawaban tanpa proses | Tabel 2×2 dikerjakan sendiri dulu | Paham alasan, bukan hafal angka |
+| Chatbot langsung memberi angka | Tutor: 1 tanggapan + 1 pertanyaan, tanpa jawaban akhir | Tetap bisa saat AI tidak ada |
+| Merasa paham padahal belum | Mode Penguji menandai miskonsepsi | Bisa mempertanggungjawabkan jawaban |
+
+**Bukti uji 6 Des 2026, 4 peserta di luar tim, tanpa bantuan fasilitator:** skor **3 → 7,5**
+
+::: {.notes}
+(1:30–2:40) Jelaskan mekanismenya per baris. Antisipasi keberatan "lebih cepat tanya langsung": cepat, tetapi pemahaman justru terbangun saat menghitung sendiri.
+:::
+
+## D — Desire: dari keadaan sekarang ke yang dituju
+
+| | Sekarang | Dituju | Hasil uji |
+|---|---|---|---|
+| Skor | 3/10 | ≥ 8/10 | 7,5 · **2 dari 4** tercapai |
+| Transfer tanpa AI (S5) | 0,25 | 2 | 1,5 · **2 dari 4** |
+| Periksa jawaban AI (S4) | 0,25 | 2 | 0,75 · **0 dari 4** |
+| *Normalized gain* | – | ≥ 0,5 | 0,64 · **4 dari 4** |
+
+**Batas jujur:** bisa menghitung ≠ bisa memeriksa jawaban AI · pilot sudah menandai soal 4, tetapi belum direvisi · 4 peserta, 1 konsep, 1 sesi
+
+::: {.notes}
+(2:40–3:50) Bingkai dari sisi pendengar: ini keadaan yang bisa mereka capai. Tunjukkan bagian yang sudah tercapai dan yang belum, tanpa melebih-lebihkan.
+:::
+
+## A — Action: hambatan dan tiga langkah
+
+| Hambatan | Jawaban |
 |---|---|
-| R1 Tabel 2×2 manual | Tetap wajib di awal |
-| R2 Tanya chatbot langsung | **Ditolak**: paham semu |
-| R3 *Socratic AI Tutor* + penguji miskonsepsi | **Dipilih** |
+| Waktu | Satu soal dulu, ±15 menit, sebelum membuka AI |
+| Usaha | Panggil tutor tepat saat macet, sertakan upayamu |
+| Risiko AI salah | Uji akhir tanpa AI, periksa satu jawaban chatbot |
 
-*Learning Agent*: **Mode Tutor** (satu tanggapan + satu pertanyaan, tanpa jawaban akhir) → **Mode Penguji** (cek miskonsepsi)
+1. **Coba dulu tanpa AI** · 2. **Pakai AI sebagai penanya** · 3. **Uji dirimu sendiri**
 
-::: {.notes}
-(1:20–2:30) Interest. Jelaskan alur: coba sendiri dulu dengan tabel 2×2, panggil tutor saat macet, lalu uji pemahaman. Kalau sempat, tunjukkan satu potong transkrip tutor.
-:::
+**Langkah tim:** revisi S4, tambah latihan memeriksa jawaban AI, uji ulang sebelum C-L01 *reviewed*
 
-## Uji pada 4 mahasiswa di luar tim
-
-| Ukuran | Pre | Post |
-|---|:---:|:---:|
-| Skor total (0–10) | 3,0 | **7,5** |
-| Soal transfer S5 (0–2) | 0,25 | **1,50** |
-| Pengaruh prevalensi S3 (0–2) | 1,0 | **2,0** |
-| *Normalized gain* | – | **0,64** (semua ≥ 0,5) |
-
-6 Desember 2026 · P-L01 v0.4 di Gemini web · Form A/B paralel
+**II** menyusun dan menilai · **CI** kriteria dan rute disepakati Tim 01–02 · **AI** draf dan tutor, diperiksa manusia
 
 ::: {.notes}
-(2:30–3:20) Desire. Tunjukkan bahwa semua peserta belajar tanpa bantuan fasilitator dan semuanya mencapai gain minimal 0,5.
-:::
-
-## Yang belum berhasil
-
-- Hanya **2 dari 4** memenuhi semua kriteria
-- Mengenali kesalahan chatbot (S4) tetap rendah: **0,75 dari 2**
-- Pilot sudah menandai soal 4 membingungkan, **tetapi belum direvisi**
-
-**Pelajaran:** bisa menghitung ≠ bisa memeriksa jawaban AI
-
-Batas: 4 peserta, 1 konsep, 1 sesi, tanpa kelompok pembanding
-
-::: {.notes}
-(3:20–4:10) Sampaikan dengan jujur. Ini bagian yang membedakan hasil uji dari klaim promosi. Akui bahwa kesalahan proses ada di tim kami sendiri.
-:::
-
-## Ajakan
-
-1. Kerjakan **pre-test tanpa AI**
-2. Ikuti **Learning Path tema 01**, pakai *Learning Agent* saat macet
-3. Kerjakan **post-test** dan bandingkan skor sendiri
-
-Langkah tim berikutnya: revisi S4, tambah latihan memeriksa jawaban AI, uji ulang.
-
-**II:** tiap anggota menyusun dan menilai · **CI:** Tim 01–02 menyepakati kriteria dan rute · **AI:** draf dan tutor, diperiksa manusia
-
-::: {.notes}
-(4:10–5:00) Action. Tutup dengan ajakan dan peran II, CI, AI. Siap menjawab pertanyaan: "Apa buktinya berhasil?" dan "Kenapa hanya 2 dari 4?"
+(3:50–5:00) Tutup dengan ajakan konkret yang menjawab hambatan. Siap menjawab: "Apa buktinya berhasil?" dan "Kenapa hanya 2 dari 4?"
 :::
