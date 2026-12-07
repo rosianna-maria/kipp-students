@@ -17,7 +17,11 @@ listing:
 ---
 
 Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang disarankan: `Belum dimulai`, `Draft`, `Siap dinilai`, `Perlu revisi`, atau `Tercapai`.
-
+::: {.callout-note title="UAS — KIPP Triune Academic Commons"}
+- [Indeks portfolio UAS](UAS/index.qmd)
+- [Paper TAIDA: Dari Jawaban ke Pemahaman](UAS/paper.qmd)
+- [Slide 5 menit: Dari Jawaban ke Pemahaman](UAS/slides.qmd)
+:::
 ::: {.callout-tip title="Butuh contoh?"}
 Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
 :::
