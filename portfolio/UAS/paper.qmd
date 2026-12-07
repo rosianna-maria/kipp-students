@@ -12,6 +12,8 @@ format:
 
 **Abstrak.** Paper ini adalah pesan TAIDA (*Target → Attention → Interest → Desire → Action*) tentang satu problem akademik: mahasiswa menerima jawaban chatbot tanpa mampu memeriksanya, sehingga merasa paham padahal belum. Target pesan adalah mahasiswa tingkat 1–2 yang belajar mandiri dengan chatbot. Perhatian dibangun dari bukti pre-test, minat dari mekanisme AI sebagai penanya beserta hasil ujinya, keinginan dari perbandingan keadaan awal dan keadaan yang dituju, dan tindakan dari tiga langkah yang menjawab hambatan pembaca. Bukti berasal dari uji Tim 01–02 KIPP Triune Academic Commons pada empat mahasiswa yang belum belajar probabilitas: skor rata-rata naik dari 3 menjadi 7,5 dari 10 (*normalized gain* 0,64), tetapi hanya dua dari empat memenuhi semua kriteria dan kemampuan mengenali kesalahan chatbot tetap rendah.
 
+**Kata kunci:** probabilitas bersyarat; Teorema Bayes; AI sebagai tutor; paham semu; TAIDA
+
 # Target: siapa yang mengalami dan bisa bertindak
 
 **Person:** mahasiswa S1 tingkat 1–2 yang belum pernah belajar probabilitas dan statistika secara formal. **Character:** pembelajar mandiri yang memakai chatbot karena cepat. **Situasi:** sedang mengerjakan soal atau tugas sendiri, tanpa dosen atau asisten di dekatnya, sehingga jawaban chatbot sering menjadi rujukan terakhir.
@@ -84,6 +86,16 @@ Tim 01–02 membandingkan tiga rute: mencoba sendiri dengan tabel 2×2 (R1), ber
 **Peran II, CI, dan AI.** Kecerdasan individu terlihat dari tiap anggota yang menyusun artefak dan menilai jawaban dengan rubrik; kecerdasan kolektif dari Tim 01–02 yang menyepakati konsep, kriteria, dan rute sebelum uji; AI membantu draf dan menjadi tutor, sementara semua angka dan keputusan diperiksa manusia.
 
 **Deklarasi AI.** Claude (Anthropic) membantu menyusun draf instrumen, rubrik, dan naskah paper ini. Seluruh angka dihitung ulang dari data sesi uji, dan klaim disesuaikan dengan hasil yang benar-benar diperoleh. Gemini (versi web) dipakai sebagai tutor dalam sesi uji.
+
+# Pemetaan TAIDA {.unnumbered}
+
+| Tahap | Pertanyaan bagi penulis | Jawaban dalam paper ini |
+|---|---|---|
+| **Target** | Siapa pembacanya dan kemampuan apa yang dituju? | Mahasiswa tingkat 1–2 yang belum belajar probstat; mampu menalar peluang bersyarat dan memeriksa jawaban AI tanpa bantuan AI |
+| **Attention** | Kesulitan nyata apa yang menarik perhatian? | Soal tes 90% yang sebenarnya hanya ±22%; pre-test rata-rata 3 dari 10 |
+| **Interest** | Mengapa pembaca mau mempelajarinya? | Mekanisme tabel 2×2 + tutor AI yang hanya bertanya; skor uji 3 → 7,5 |
+| **Desire** | Manfaat realistis apa yang dicapai? | Bisa mempertanggungjawabkan jawaban; batas jujur: 2 dari 4 lolos semua kriteria, S4 masih rendah |
+| **Action** | Apa langkah pertama dan bukti keberhasilannya? | Coba tanpa AI, pakai AI sebagai penanya, uji diri dengan soal baru tanpa AI |
 
 # Referensi {.unnumbered}
 

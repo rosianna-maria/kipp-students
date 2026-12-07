@@ -1,0 +1,183 @@
+---
+title: "Dari Jawaban ke Pemahaman"
+subtitle: "Pesan TAIDA — Problem Akademik: AI sebagai penanya untuk belajar probabilitas bersyarat"
+author: "Rosianna Maria Aviv Silalahi — 18225083 · Tim 01, KIPP Triune Academic Commons"
+date: "2026-12-07"
+format:
+  revealjs:
+    slide-number: c/t
+    progress: true
+    transition: fade
+    width: 1600
+    height: 900
+    lang: id
+    include-in-header:
+      text: |
+        <style>
+        .reveal table { font-size: 0.55em; }
+        .reveal .column > p, .reveal .column > ul, .reveal .column > ol { font-size: 0.8em; }
+        .reveal .column svg { width: 100% !important; max-width: 100% !important; height: auto !important; max-height: 640px; }
+        .reveal .panel { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 0.5em; }
+        .reveal .panel .mermaid { background: transparent; text-align: center; }
+        .reveal .panel foreignObject div, .reveal .panel foreignObject span, .reveal .panel foreignObject p { text-transform: none !important; letter-spacing: normal !important; font-weight: 500 !important; overflow: visible !important; }
+        .reveal .panel foreignObject { overflow: visible !important; }
+        .reveal .panel .mermaid .nodeLabel { white-space: nowrap; }
+        </style>
+mermaid:
+  theme: neutral
+---
+
+## T — Target: siapa yang mengalami dan bisa bertindak
+
+:::: {.columns}
+::: {.column width="50%"}
+| | |
+|---|---|
+| **Person** | Mahasiswa tingkat 1–2 yang belum belajar probstat |
+| **Character** | Pembelajar mandiri yang memakai chatbot karena cepat |
+| **Situasi** | Mengerjakan soal sendiri, jawaban chatbot jadi rujukan terakhir |
+
+Wawancara R01–R03 (6 Des 2026): persentase dari sistem dibaca langsung sebagai peluang.
+:::
+::: {.column width="50%"}
+<div class="panel">
+
+```{mermaid}
+flowchart LR
+    A["Sekarang<br/>menyalin angka<br/>dari chatbot"] --> B["Kesenjangan<br/>tidak bisa<br/>memeriksa jawaban"]
+    B --> C["Target<br/>bisa menalar<br/>dan menjelaskan<br/>tanpa AI"]
+```
+
+</div>
+:::
+::::
+
+::: {.notes}
+(0:00–0:45) Pesan ini untuk mahasiswa tingkat satu dan dua yang belum pernah belajar probabilitas dan statistika, tetapi sudah terbiasa belajar sendiri dengan chatbot karena cepat. Situasinya sering terjadi: saat mengerjakan soal sendiri, jawaban chatbot menjadi rujukan terakhir dan jarang diperiksa ulang. Ini bukan asumsi tim. Dalam wawancara singkat dengan tiga responden pada 6 Desember, mereka cenderung membaca angka persentase dari sebuah sistem sebagai peluang kejadian secara langsung, dan merasa butuh contoh konkret. Diagram di kanan merangkum kesenjangannya. Saat ini banyak dari kita menyalin angka dari chatbot. Masalahnya, kita tidak punya cara untuk memeriksa apakah angka itu benar. Targetnya adalah mahasiswa bisa menalar sendiri, menjelaskan alasannya, dan menyelesaikan soal baru tanpa bantuan AI. Merekalah yang bisa mengubah cara belajarnya sendiri, mulai dari soal berikutnya.
+:::
+
+## A — Attention: berapa peluang Andi sakit?
+
+:::: {.columns}
+::: {.column width="50%"}
+Tes mendeteksi **90%** orang sakit. Andi positif.
+
+**Sekitar 22%**, bukan 90%.
+
+Pre-test kami: rata-rata **3 dari 10**
+
+Mengenali kesalahan chatbot: **0,25 dari 2**
+:::
+::: {.column width="50%"}
+<div class="panel">
+
+```{mermaid}
+flowchart TD
+    A["1.000 orang"] --> B["30 sakit"]
+    A --> C["970 sehat"]
+    B --> D["27 positif"]
+    C --> E["97 positif palsu"]
+    D --> F["124 positif<br/>27/124 ≈ 22%"]
+    E --> F
+```
+
+</div>
+:::
+::::
+
+::: {.notes}
+(0:45–1:30) Saya mulai dengan satu pertanyaan. Sebuah tes bisa mendeteksi 90 persen orang yang sakit, dan hasil tes Andi positif. Berapa peluang Andi benar-benar sakit? Tunggu sebentar, biarkan audiens menebak. Kebanyakan orang menjawab 90 persen. Jawaban yang benar sekitar 22 persen. Diagram menjelaskan alasannya. Dari seribu orang, hanya tiga puluh yang sakit, dan dua puluh tujuh di antaranya terdeteksi positif. Tetapi dari sembilan ratus tujuh puluh orang sehat, sembilan puluh tujuh juga keliru dinyatakan positif. Jadi dari seratus dua puluh empat orang yang positif, hanya dua puluh tujuh yang benar-benar sakit. Ini bukan soal teori saja. Pada pre-test kami, rata-rata skor peserta hanya tiga dari sepuluh, dan kemampuan mengenali kesalahan chatbot hanya nol koma dua lima dari dua. Problem akademiknya jelas: jawaban diambil dari AI, sementara proses berpikirnya terlewat.
+:::
+
+## I — Interest: AI sebagai penanya, bukan pemberi jawaban
+
+:::: {.columns}
+::: {.column width="52%"}
+| Problem | Mechanism | Value |
+|---|---|---|
+| Jawaban tanpa proses | Tabel 2×2 dikerjakan sendiri dulu | Paham alasan, bukan hafal angka |
+| Chatbot langsung memberi angka | Tutor: 1 tanggapan + 1 pertanyaan | Tetap bisa saat AI tidak ada |
+| Merasa paham padahal belum | Mode Penguji menandai miskonsepsi | Bisa mempertanggungjawabkan jawaban |
+:::
+::: {.column width="48%"}
+<div class="panel">
+
+```{mermaid}
+flowchart TD
+    A["Soal peluang"] --> B["AI sembarangan<br/>langsung dapat angka"]
+    B --> C["Paham semu"]
+    A --> D["Coba sendiri<br/>tabel 2×2"]
+    D --> E["Tutor AI<br/>hanya bertanya"]
+    E --> F["Paham dan bisa<br/>menjelaskan"]
+```
+
+</div>
+:::
+::::
+
+::: {.notes}
+(1:30–2:40) Tabel ini membaca masalah, mekanisme, dan nilainya baris demi baris. Masalah pertama, jawaban didapat tanpa proses, jadi mekanismenya adalah mengerjakan tabel dua kali dua sendiri lebih dulu. Masalah kedua, chatbot biasa langsung memberi angka. Karena itu tutor kami dibatasi: setiap giliran hanya satu tanggapan dan satu pertanyaan, tanpa jawaban akhir. Masalah ketiga, merasa paham padahal belum, dijawab dengan Mode Penguji yang menandai dugaan miskonsepsi. Diagram di kanan membandingkan dua jalur. Jalur kiri, memakai AI sembarangan, berujung pada paham semu. Jalur kanan, mencoba sendiri lalu dibantu tutor yang hanya bertanya, berujung pada pemahaman yang bisa dijelaskan. Mungkin ada yang bertanya, bukankah lebih cepat langsung bertanya? Memang lebih cepat, tetapi pemahaman justru terbangun saat kita menghitung sendiri. Ketiga mekanisme ini sudah kami gabungkan menjadi satu Learning Agent.
+:::
+
+## D — Desire: dari keadaan sekarang ke yang dituju
+
+:::: {.columns}
+::: {.column width="55%"}
+| | Sekarang | Dituju | Hasil uji |
+|---|---|---|---|
+| Skor | 3/10 | ≥ 8/10 | 7,5 · **2 dari 4** |
+| Transfer tanpa AI (S5) | 0,25 | 2 | 1,5 · **2 dari 4** |
+| Periksa jawaban AI (S4) | 0,25 | 2 | 0,75 · **0 dari 4** |
+| *Normalized gain* | – | ≥ 0,5 | 0,64 · **4 dari 4** |
+
+**Batas jujur:** 4 peserta, 1 konsep, 1 sesi.
+:::
+::: {.column width="45%"}
+<div class="panel">
+
+```{mermaid}
+flowchart TD
+    A["Pre-test<br/>rata-rata 3/10"] --> B["Sesi belajar<br/>tabel 2×2 + tutor AI"]
+    B --> C["Post-test<br/>rata-rata 7,5/10"]
+    C --> D["Tercapai<br/>gain ≥ 0,5: 4 dari 4"]
+    C --> E["Belum tercapai<br/>periksa jawaban AI"]
+    E --> F["Revisi soal 4<br/>lalu uji ulang"]
+```
+
+</div>
+:::
+::::
+
+::: {.notes}
+(2:40–3:50) Sekarang bayangkan keadaan yang bisa dicapai. Pada sesi uji 6 Desember dengan empat peserta dari tim lain, rata-rata skor naik dari tiga menjadi tujuh koma lima dari sepuluh, dan *normalized gain* keempat peserta mencapai minimal nol koma lima. Soal transfer tanpa AI juga naik dari nol koma dua lima ke satu koma lima. Tetapi saya harus jujur tentang bagian yang belum tercapai. Hanya dua dari empat peserta yang memenuhi semua kriteria, dan kemampuan memeriksa jawaban AI tetap rendah, rata-rata nol koma tujuh lima. Artinya, bisa menghitung belum tentu bisa memeriksa jawaban AI. Masalah soal empat sebenarnya sudah terlihat saat pilot, tetapi belum sempat direvisi. Karena itu langkah berikutnya adalah merevisi soal empat lalu menguji ulang. Ingat juga batasnya: empat peserta, satu konsep, dan satu sesi, sehingga ini sinyal manfaat, bukan bukti umum.
+:::
+
+## A — Action: hambatan dan tiga langkah
+
+:::: {.columns}
+::: {.column width="52%"}
+| Hambatan | Jawaban |
+|---|---|
+| Waktu | Satu soal dulu, ±15 menit, sebelum membuka AI |
+| Usaha | Panggil tutor tepat saat macet, sertakan upayamu |
+| Risiko AI salah | Uji akhir tanpa AI, periksa satu jawaban chatbot |
+
+**II** menyusun dan menilai · **CI** kriteria disepakati Tim 01–02 · **AI** draf dan tutor, diperiksa manusia
+:::
+::: {.column width="48%"}
+<div class="panel">
+
+```{mermaid}
+flowchart LR
+    A["Buka<br/>Learning Agent<br/>tema 01"] --> B["Coba<br/>tanpa AI dulu"]
+    B --> C["Verifikasi<br/>soal baru<br/>tanpa AI"]
+    C --> D["Umpan balik<br/>komentar di PR"]
+```
+
+</div>
+:::
+::::
+
+::: {.notes}
+(3:50–5:00) Saya tahu ada hambatan. Pertama, waktu: mencoba sendiri terasa lebih lama. Jawabannya, mulai dari satu soal saja selama sekitar lima belas menit sebelum membuka AI. Kedua, usaha: kita bisa macet. Panggil tutor tepat saat macet, dan sertakan upayamu supaya pertanyaannya tepat. Ketiga, risiko AI salah. Karena itu uji akhirnya selalu tanpa AI, dan periksa satu jawaban chatbot: apakah ia menukar kondisi atau mengabaikan prevalensi. Langkahnya ada di diagram: buka Learning Agent tema satu, coba dulu tanpa AI, verifikasi dengan soal baru, lalu beri umpan balik lewat komentar di repositori. Proyek ini juga memperlihatkan tiga kecerdasan: individu yang menyusun dan menilai, kolektif yang menyepakati kriteria bersama Tim 02, dan AI yang membantu draf serta menjadi tutor, dengan semua hasil diperiksa manusia. Terima kasih, silakan bertanya.
+:::

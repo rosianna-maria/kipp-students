@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Portfolio Pembelajaran – Portfolio KIPP-2</title>
+<title>Indeks Portfolio – Portfolio KIPP-2</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -37,6 +37,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./assets/logo.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -74,12 +76,71 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Mencari"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-week','listing-title','listing-status','listing-self_score','listing-assessor_score',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      page: 20,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-title","listing-author"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -144,23 +205,142 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Indeks Portfolio</li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Indeks Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Character Map</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Intra-Self Communication Journal</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Relationship Conversation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Five-Language Translation Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Professional Discovery Interview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Target–Attention Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Problem–Solution Interest Pitch</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 8 — UTS KIPP</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Desire-State Communication</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Action &amp; Agreement Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Multi-Person Negotiation Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Community Communication Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Public Contribution Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">AI-Mediated Communication Design</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/week-15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Capstone Performance Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Portfolio Pembelajaran</h1>
+<h1 class="title">Indeks Portfolio</h1>
 </div>
 
 
 
-<div class="quarto-title-meta column-page">
+<div class="quarto-title-meta">
 
     
   
@@ -172,83 +352,948 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="portfolio-header">
-<div class="student-name">
-<p>Rosianna Maria Aviv Silalahi</p>
+<p>Perbarui metadata di bagian atas setiap file <code>week-XX.qmd</code>. Nilai <code>status</code> yang disarankan: <code>Belum dimulai</code>, <code>Draft</code>, <code>Siap dinilai</code>, <code>Perlu revisi</code>, atau <code>Tercapai</code>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="UAS — KIPP Triune Academic Commons">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
 </div>
-<div class="student-meta">
-18225083 · Sistem dan Teknologi Informasi · 2025
-</div>
-</div>
-<p>Portfolio ini merekam perkembangan kompetensi pada mata kuliah <strong>Komunikasi Inter Personal dan Publik</strong>. Setiap klaim pencapaian harus terhubung pada evidence, feedback, refleksi, dan tindakan perbaikan.</p>
-<div class="status-strip">
-<div>
-<strong>15 minggu</strong>jalur pembelajaran
-</div>
-<div>
-<strong>5 domain</strong>relasi personal hingga publik
-</div>
-<div>
-<strong>1 portfolio</strong>bukti perkembangan yang dapat ditinjau
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>UAS — KIPP Triune Academic Commons
 </div>
 </div>
-<section id="mulai-dari-sini" class="level2">
-<h2 class="anchored" data-anchor-id="mulai-dari-sini">Mulai dari sini</h2>
-<ol type="1">
-<li>Buka <a href="./course/index.html">Perkuliahan</a> untuk membaca pengantar, membuka <a href="./slides.html">slide html</a> dan <a href="./slides-pdf/index.html">Slide PDF</a>, dan mengerjakan quiz atau <a href="./lk/index.html">lembar kerja</a>.</li>
-<li>Isi halaman evidence pada <a href="./portfolio/index.html">Portfolio</a> setelah latihan atau performance.</li>
-<li>Gunakan <a href="./assessment/rubric.html">Rubrik</a> untuk self-assessment sebelum meminta penilaian.</li>
-<li>Perbarui status dan skor pada metadata halaman portfolio agar ringkasan otomatis ikut berubah.</li>
-<li>Manfaatkan <a href="buku/Komunikasi-Interpersonal-dan-Publik.pdf">buku 1</a> dan <a href="buku/Prinsip-Prinsip-Komunikasi.pdf">buku 2</a> untuk referensi teori dan praktik komunikasi interpersonal dan publik, <a href="buku/DayaTarik.pdf">artikel</a> dan <a href="buku/Buku_Suplemen_Reading_KIPP_City_of_Eden.pdf">suplemen</a> untuk latihan tambahan.</li>
-</ol>
-</section>
-<section id="pencapaian-semester" class="level2">
-<h2 class="anchored" data-anchor-id="pencapaian-semester">Pencapaian semester</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 30%">
-<col style="width: 40%">
-<col style="width: 30%">
-</colgroup>
+<div class="callout-body-container callout-body">
+<ul>
+<li><a href="UAS/index.qmd">Indeks portfolio UAS</a></li>
+<li><a href="UAS/paper.qmd">Paper TAIDA: Dari Jawaban ke Pemahaman</a></li>
+<li><a href="UAS/slides.qmd">Slide 5 menit: Dari Jawaban ke Pemahaman</a></li>
+</ul>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled" title="Butuh contoh?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Butuh contoh?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Lihat <a href="../examples/index.qmd">contoh portfolio lengkap untuk Minggu 1–15</a>. Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.</p>
+</div>
+</div>
+
+
+
+
+<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-listing-sort" class="form-select" aria-label="Urut berdasar" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Urut berdasar</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-title-sort" data-direction="asc">
+        Evidence
+      </option>
+    </select>
+  </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<table class="quarto-listing-table table">
 <thead>
-<tr class="header">
-<th>Tahap</th>
-<th style="text-align: right;">Minggu</th>
-<th>Fokus pencapaian</th>
+<tr>
+
+<th>
+Minggu
+</th>
+
+<th>
+<a class="sort" data-sort="listing-title-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Evidence</a>
+</th>
+
+<th>
+Status
+</th>
+
+<th>
+Self
+</th>
+
+<th>
+Assessor
+</th>
+
 </tr>
 </thead>
-<tbody>
-<tr class="odd">
-<td>Fondasi personal</td>
-<td style="text-align: right;">1–4</td>
-<td>person, narrative, relationship, language</td>
+<tbody class="list">
+
+<tr data-index="0" data-listing-file-modified-sort="1793237647097" data-listing-reading-time-sort="3" data-listing-word-count-sort="510" data-listing-title-sort="Contoh Minggu 1 — Character Map" data-listing-filename-sort="week-01.qmd">
+<td>
+<span class="listing-week">1</span>
+</td>
+<td>
+<a href="./examples/week-01.html" class="title listing-title">Contoh Minggu 1 — Character Map</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
 </tr>
-<tr class="even">
-<td>Value dan TAIDA</td>
-<td style="text-align: right;">5–10</td>
-<td>discovery, attention, interest, desire, action</td>
+
+<tr data-index="1" data-categories="Rm9uZGFzaSUyQ1BlcnNvbg==" data-listing-file-modified-sort="1794138284537" data-listing-reading-time-sort="6" data-listing-word-count-sort="1126" data-listing-title-sort="Character Map" data-listing-filename-sort="week-01.qmd">
+<td>
+<span class="listing-week">1</span>
+</td>
+<td>
+<a href="./portfolio/week-01.html" class="title listing-title">Character Map</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
 </tr>
-<tr class="odd">
-<td>Relasi berskala</td>
-<td style="text-align: right;">11–14</td>
-<td>negotiation, community, public, AI mediation</td>
+
+<tr data-index="2" data-listing-file-modified-sort="1790427893952" data-listing-reading-time-sort="3" data-listing-word-count-sort="415" data-listing-title-sort="Contoh Minggu 2 — Intra-Self Journal" data-listing-filename-sort="week-02.qmd">
+<td>
+<span class="listing-week">2</span>
+</td>
+<td>
+<a href="./examples/week-02.html" class="title listing-title">Contoh Minggu 2 — Intra-Self Journal</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
 </tr>
-<tr class="even">
-<td>Integrasi</td>
-<td style="text-align: right;">15</td>
-<td>capstone person-centered communication</td>
+
+<tr data-index="3" data-categories="Rm9uZGFzaSUyQ0ludHJhLVNlbGY=" data-listing-file-modified-sort="1792485464162" data-listing-reading-time-sort="8" data-listing-word-count-sort="1560" data-listing-title-sort="Intra-Self Communication Journal" data-listing-filename-sort="week-02.qmd">
+<td>
+<span class="listing-week">2</span>
+</td>
+<td>
+<a href="./portfolio/week-02.html" class="title listing-title">Intra-Self Communication Journal</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20 (Lanjut)</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
 </tr>
+
+<tr data-index="4" data-listing-file-modified-sort="1790427893953" data-listing-reading-time-sort="3" data-listing-word-count-sort="412" data-listing-title-sort="Contoh Minggu 3 — Relationship Conversation" data-listing-filename-sort="week-03.qmd">
+<td>
+<span class="listing-week">3</span>
+</td>
+<td>
+<a href="./examples/week-03.html" class="title listing-title">Contoh Minggu 3 — Relationship Conversation</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="5" data-categories="Rm9uZGFzaSUyQ1JlbGF0aW9uc2hpcA==" data-listing-file-modified-sort="1792485949313" data-listing-reading-time-sort="7" data-listing-word-count-sort="1397" data-listing-title-sort="Relationship Conversation" data-listing-filename-sort="week-03.qmd">
+<td>
+<span class="listing-week">3</span>
+</td>
+<td>
+<a href="./portfolio/week-03.html" class="title listing-title">Relationship Conversation</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20 (Lanjut)</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="6" data-listing-file-modified-sort="1790427893956" data-listing-reading-time-sort="2" data-listing-word-count-sort="398" data-listing-title-sort="Contoh Minggu 4 — Five-Language Translation" data-listing-filename-sort="week-04.qmd">
+<td>
+<span class="listing-week">4</span>
+</td>
+<td>
+<a href="./examples/week-04.html" class="title listing-title">Contoh Minggu 4 — Five-Language Translation</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="7" data-categories="Rm9uZGFzaSUyQ0xhbmd1YWdl" data-listing-file-modified-sort="1790498644172" data-listing-reading-time-sort="8" data-listing-word-count-sort="1502" data-listing-title-sort="Five-Language Translation Portfolio" data-listing-filename-sort="week-04.qmd">
+<td>
+<span class="listing-week">4</span>
+</td>
+<td>
+<a href="./portfolio/week-04.html" class="title listing-title">Five-Language Translation Portfolio</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20 (Lanjut)</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="8" data-listing-file-modified-sort="1790427893956" data-listing-reading-time-sort="3" data-listing-word-count-sort="405" data-listing-title-sort="Contoh Minggu 5 — Discovery Interview" data-listing-filename-sort="week-05.qmd">
+<td>
+<span class="listing-week">5</span>
+</td>
+<td>
+<a href="./examples/week-05.html" class="title listing-title">Contoh Minggu 5 — Discovery Interview</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="9" data-categories="UHJvZmVzc2lvbmFsJTJDRGlzY292ZXJ5" data-listing-file-modified-sort="1790513023499" data-listing-reading-time-sort="7" data-listing-word-count-sort="1334" data-listing-title-sort="Professional Discovery Interview" data-listing-filename-sort="week-05.qmd">
+<td>
+<span class="listing-week">5</span>
+</td>
+<td>
+<a href="./portfolio/week-05.html" class="title listing-title">Professional Discovery Interview</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20 (Lanjut)</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="10" data-listing-file-modified-sort="1790427893958" data-listing-reading-time-sort="2" data-listing-word-count-sort="386" data-listing-title-sort="Contoh Minggu 6 — Target–Attention Challenge" data-listing-filename-sort="week-06.qmd">
+<td>
+<span class="listing-week">6</span>
+</td>
+<td>
+<a href="./examples/week-06.html" class="title listing-title">Contoh Minggu 6 — Target–Attention Challenge</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="11" data-categories="VEFJREElMkNBdHRlbnRpb24=" data-listing-file-modified-sort="1793248677461" data-listing-reading-time-sort="6" data-listing-word-count-sort="1039" data-listing-title-sort="Target–Attention Challenge" data-listing-filename-sort="week-06.qmd">
+<td>
+<span class="listing-week">6</span>
+</td>
+<td>
+<a href="./portfolio/week-06.html" class="title listing-title">Target–Attention Challenge</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="12" data-listing-file-modified-sort="1790427893959" data-listing-reading-time-sort="2" data-listing-word-count-sort="365" data-listing-title-sort="Contoh Minggu 7 — Interest Pitch" data-listing-filename-sort="week-07.qmd">
+<td>
+<span class="listing-week">7</span>
+</td>
+<td>
+<a href="./examples/week-07.html" class="title listing-title">Contoh Minggu 7 — Interest Pitch</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="13" data-categories="VEFJREElMkNJbnRlcmVzdA==" data-listing-file-modified-sort="1794139773989" data-listing-reading-time-sort="6" data-listing-word-count-sort="1045" data-listing-title-sort="Problem–Solution Interest Pitch" data-listing-filename-sort="week-07.qmd">
+<td>
+<span class="listing-week">7</span>
+</td>
+<td>
+<a href="./portfolio/week-07.html" class="title listing-title">Problem–Solution Interest Pitch</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="14" data-listing-file-modified-sort="1790427893960" data-listing-reading-time-sort="2" data-listing-word-count-sort="362" data-listing-title-sort="Contoh Minggu 8 — UTS Performance" data-listing-filename-sort="week-08.qmd">
+<td>
+<span class="listing-week">8</span>
+</td>
+<td>
+<a href="./examples/week-08.html" class="title listing-title">Contoh Minggu 8 — UTS Performance</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="15" data-categories="VVRT" data-listing-file-modified-sort="1792472326349" data-listing-reading-time-sort="5" data-listing-word-count-sort="879" data-listing-title-sort="Portfolio Minggu 8 — UTS KIPP" data-listing-filename-sort="week-08.qmd">
+<td>
+<span class="listing-week">8</span>
+</td>
+<td>
+<a href="./portfolio/week-08.html" class="title listing-title">Portfolio Minggu 8 — UTS KIPP</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="16" data-listing-file-modified-sort="1790427893962" data-listing-reading-time-sort="2" data-listing-word-count-sort="360" data-listing-title-sort="Contoh Minggu 9 — Desire-State Communication" data-listing-filename-sort="week-09.qmd">
+<td>
+<span class="listing-week">9</span>
+</td>
+<td>
+<a href="./examples/week-09.html" class="title listing-title">Contoh Minggu 9 — Desire-State Communication</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="17" data-categories="VEFJREElMkNEZXNpcmU=" data-listing-file-modified-sort="1793252449111" data-listing-reading-time-sort="7" data-listing-word-count-sort="1247" data-listing-title-sort="Desire-State Communication" data-listing-filename-sort="week-09.qmd">
+<td>
+<span class="listing-week">9</span>
+</td>
+<td>
+<a href="./portfolio/week-09.html" class="title listing-title">Desire-State Communication</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="18" data-listing-file-modified-sort="1790427893963" data-listing-reading-time-sort="2" data-listing-word-count-sort="335" data-listing-title-sort="Contoh Minggu 10 — Action &amp; Agreement" data-listing-filename-sort="week-10.qmd">
+<td>
+<span class="listing-week">10</span>
+</td>
+<td>
+<a href="./examples/week-10.html" class="title listing-title">Contoh Minggu 10 — Action &amp; Agreement</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="19" data-categories="VEFJREElMkNBY3Rpb24=" data-listing-file-modified-sort="1794140559048" data-listing-reading-time-sort="6" data-listing-word-count-sort="1193" data-listing-title-sort="Action &amp; Agreement Challenge" data-listing-filename-sort="week-10.qmd">
+<td>
+<span class="listing-week">10</span>
+</td>
+<td>
+<a href="./portfolio/week-10.html" class="title listing-title">Action &amp; Agreement Challenge</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="20" data-listing-file-modified-sort="1790427893965" data-listing-reading-time-sort="2" data-listing-word-count-sort="390" data-listing-title-sort="Contoh Minggu 11 — Multi-Person Negotiation" data-listing-filename-sort="week-11.qmd">
+<td>
+<span class="listing-week">11</span>
+</td>
+<td>
+<a href="./examples/week-11.html" class="title listing-title">Contoh Minggu 11 — Multi-Person Negotiation</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="21" data-categories="TmVnb3RpYXRpb24lMkNTdGFrZWhvbGRlcg==" data-listing-file-modified-sort="1793360934118" data-listing-reading-time-sort="7" data-listing-word-count-sort="1253" data-listing-title-sort="Multi-Person Negotiation Challenge" data-listing-filename-sort="week-11.qmd">
+<td>
+<span class="listing-week">11</span>
+</td>
+<td>
+<a href="./portfolio/week-11.html" class="title listing-title">Multi-Person Negotiation Challenge</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="22" data-listing-file-modified-sort="1790427893966" data-listing-reading-time-sort="2" data-listing-word-count-sort="365" data-listing-title-sort="Contoh Minggu 12 — Community Communication" data-listing-filename-sort="week-12.qmd">
+<td>
+<span class="listing-week">12</span>
+</td>
+<td>
+<a href="./examples/week-12.html" class="title listing-title">Contoh Minggu 12 — Community Communication</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="23" data-categories="Q29tbXVuaXR5JTJDRGVsaWJlcmF0aW9u" data-listing-file-modified-sort="1793363077915" data-listing-reading-time-sort="7" data-listing-word-count-sort="1327" data-listing-title-sort="Community Communication Challenge" data-listing-filename-sort="week-12.qmd">
+<td>
+<span class="listing-week">12</span>
+</td>
+<td>
+<a href="./portfolio/week-12.html" class="title listing-title">Community Communication Challenge</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="24" data-listing-file-modified-sort="1790427893967" data-listing-reading-time-sort="2" data-listing-word-count-sort="330" data-listing-title-sort="Contoh Minggu 13 — Public Contribution" data-listing-filename-sort="week-13.qmd">
+<td>
+<span class="listing-week">13</span>
+</td>
+<td>
+<a href="./examples/week-13.html" class="title listing-title">Contoh Minggu 13 — Public Contribution</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="25" data-categories="UHVibGljJTJDQ29udHJpYnV0aW9u" data-listing-file-modified-sort="1794142215693" data-listing-reading-time-sort="7" data-listing-word-count-sort="1397" data-listing-title-sort="Public Contribution Challenge" data-listing-filename-sort="week-13.qmd">
+<td>
+<span class="listing-week">13</span>
+</td>
+<td>
+<a href="./portfolio/week-13.html" class="title listing-title">Public Contribution Challenge</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="26" data-listing-file-modified-sort="1790427893968" data-listing-reading-time-sort="2" data-listing-word-count-sort="367" data-listing-title-sort="Contoh Minggu 14 — AI-Mediated Communication" data-listing-filename-sort="week-14.qmd">
+<td>
+<span class="listing-week">14</span>
+</td>
+<td>
+<a href="./examples/week-14.html" class="title listing-title">Contoh Minggu 14 — AI-Mediated Communication</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="27" data-categories="QUklMkNFdGhpY3M=" data-listing-file-modified-sort="1794142586766" data-listing-reading-time-sort="7" data-listing-word-count-sort="1227" data-listing-title-sort="AI-Mediated Communication Design" data-listing-filename-sort="week-14.qmd">
+<td>
+<span class="listing-week">14</span>
+</td>
+<td>
+<a href="./portfolio/week-14.html" class="title listing-title">AI-Mediated Communication Design</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="28" data-listing-file-modified-sort="1790427893969" data-listing-reading-time-sort="3" data-listing-word-count-sort="491" data-listing-title-sort="Contoh Minggu 15 — Capstone Performance" data-listing-filename-sort="week-15.qmd">
+<td>
+<span class="listing-week">15</span>
+</td>
+<td>
+<a href="./examples/week-15.html" class="title listing-title">Contoh Minggu 15 — Capstone Performance</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="29" data-categories="QXNzZXNzbWVudCUyQ0NhcHN0b25l" data-listing-file-modified-sort="1796445212651" data-listing-reading-time-sort="7" data-listing-word-count-sort="1372" data-listing-title-sort="Capstone Performance Portfolio" data-listing-filename-sort="week-15.qmd">
+<td>
+<span class="listing-week">15</span>
+</td>
+<td>
+<a href="./portfolio/week-15.html" class="title listing-title">Capstone Performance Portfolio</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">20/20</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="30" data-listing-file-modified-sort="1790427891062" data-listing-reading-time-sort="2" data-listing-word-count-sort="210" data-listing-title-sort="Minggu 1 — Communication Is About Persons" data-listing-filename-sort="week-01.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-01.html" class="title listing-title">Minggu 1 — Communication Is About Persons</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="31" data-listing-file-modified-sort="1790427891065" data-listing-reading-time-sort="1" data-listing-word-count-sort="200" data-listing-title-sort="Minggu 2 — Intra-Self Communication" data-listing-filename-sort="week-02.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-02.html" class="title listing-title">Minggu 2 — Intra-Self Communication</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="32" data-listing-file-modified-sort="1790427891075" data-listing-reading-time-sort="1" data-listing-word-count-sort="186" data-listing-title-sort="Minggu 3 — Family &amp; Friends" data-listing-filename-sort="week-03.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-03.html" class="title listing-title">Minggu 3 — Family &amp; Friends</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="33" data-listing-file-modified-sort="1790427891079" data-listing-reading-time-sort="1" data-listing-word-count-sort="192" data-listing-title-sort="Minggu 4 — Language of Person and Character" data-listing-filename-sort="week-04.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-04.html" class="title listing-title">Minggu 4 — Language of Person and Character</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="34" data-listing-file-modified-sort="1790427891081" data-listing-reading-time-sort="1" data-listing-word-count-sort="190" data-listing-title-sort="Minggu 5 — Working Colleagues" data-listing-filename-sort="week-05.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-05.html" class="title listing-title">Minggu 5 — Working Colleagues</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="35" data-listing-file-modified-sort="1790427891084" data-listing-reading-time-sort="1" data-listing-word-count-sort="198" data-listing-title-sort="Minggu 6 — TAIDA I: Target &amp; Attention" data-listing-filename-sort="week-06.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-06.html" class="title listing-title">Minggu 6 — TAIDA I: Target &amp; Attention</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="36" data-listing-file-modified-sort="1790427891087" data-listing-reading-time-sort="1" data-listing-word-count-sort="193" data-listing-title-sort="Minggu 7 — TAIDA II: Interest" data-listing-filename-sort="week-07.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-07.html" class="title listing-title">Minggu 7 — TAIDA II: Interest</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="37" data-listing-file-modified-sort="1790427891089" data-listing-reading-time-sort="1" data-listing-word-count-sort="191" data-listing-title-sort="Minggu 8 — UTS Performance Lab" data-listing-filename-sort="week-08.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-08.html" class="title listing-title">Minggu 8 — UTS Performance Lab</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="38" data-listing-file-modified-sort="1790427891092" data-listing-reading-time-sort="1" data-listing-word-count-sort="183" data-listing-title-sort="Minggu 9 — TAIDA III: Desire" data-listing-filename-sort="week-09.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-09.html" class="title listing-title">Minggu 9 — TAIDA III: Desire</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="39" data-listing-file-modified-sort="1790427891094" data-listing-reading-time-sort="1" data-listing-word-count-sort="194" data-listing-title-sort="Minggu 10 — TAIDA IV: Action" data-listing-filename-sort="week-10.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-10.html" class="title listing-title">Minggu 10 — TAIDA IV: Action</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="40" data-listing-file-modified-sort="1790427891095" data-listing-reading-time-sort="1" data-listing-word-count-sort="189" data-listing-title-sort="Minggu 11 — Multi-Person Negotiation" data-listing-filename-sort="week-11.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-11.html" class="title listing-title">Minggu 11 — Multi-Person Negotiation</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="41" data-listing-file-modified-sort="1790427891097" data-listing-reading-time-sort="1" data-listing-word-count-sort="188" data-listing-title-sort="Minggu 12 — Neighbors &amp; Communities" data-listing-filename-sort="week-12.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-12.html" class="title listing-title">Minggu 12 — Neighbors &amp; Communities</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="42" data-listing-file-modified-sort="1790427891098" data-listing-reading-time-sort="1" data-listing-word-count-sort="198" data-listing-title-sort="Minggu 13 — Communicating with the World" data-listing-filename-sort="week-13.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-13.html" class="title listing-title">Minggu 13 — Communicating with the World</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="43" data-listing-file-modified-sort="1790427891100" data-listing-reading-time-sort="1" data-listing-word-count-sort="195" data-listing-title-sort="Minggu 14 — AI-Mediated Communication" data-listing-filename-sort="week-14.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-14.html" class="title listing-title">Minggu 14 — AI-Mediated Communication</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="44" data-listing-file-modified-sort="1790427891102" data-listing-reading-time-sort="1" data-listing-word-count-sort="197" data-listing-title-sort="Minggu 15 — Capstone" data-listing-filename-sort="week-15.qmd">
+<td>
+<span class="listing-week">&nbsp;</span>
+</td>
+<td>
+<a href="./course/week-15.html" class="title listing-title">Minggu 15 — Capstone</a>
+</td>
+<td>
+<span class="listing-status">&nbsp;</span>
+</td>
+<td>
+<span class="listing-self_score">&nbsp;</span>
+</td>
+<td>
+<span class="listing-assessor_score">&nbsp;</span>
+</td>
+
+</tr>
+
 </tbody>
 </table>
-</section>
-<section id="evidence-terbaru" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-terbaru">Evidence terbaru</h2>
-<p>Gunakan <a href="./portfolio/index.html">indeks portfolio</a> untuk melihat status seluruh minggu. Halaman tersebut membaca field <code>status</code>, <code>self_score</code>, dan <code>assessor_score</code> dari setiap file evidence.</p>
-
-
-</section>
-
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<div class="listing-no-matching d-none">Tidak ada yang cocok</div>
+<nav id="listing-pagination" class="listing-pagination" aria-label="Page Navigation">
+  <ul class="pagination"></ul>
+</nav>
+</div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

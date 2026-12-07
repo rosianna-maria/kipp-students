@@ -92,6 +92,7 @@ website:
         - portfolio/week-13.qmd
         - portfolio/week-14.qmd
         - portfolio/week-15.qmd
+        - portfolio/UAS/index.qmd  
     - id: assessment
       title: "Assessment"
       style: docked

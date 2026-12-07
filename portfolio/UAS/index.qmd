@@ -1,24 +1,22 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Draft"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 01 (pasangan Tim 02), tema 01 *AI for Learning* — Rosianna Maria Aviv Silalahi (18225083, L/C), Farrel Garuda Haryono (18225121, K), Agastya Tristan Dhaniswara (18225093, S), Banu Agil Triyanto (18225109, P), Tirta Wening Putri Harsono (18225095, C), Athaillah Akmalu Ramadhan (18225105, C). Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons). Periode: Desember 2026. Status: artefak tema 01 sudah di-merge; tindak lanjut review di [PR #71](https://github.com/azral1962/kipp-triune-academic-commons/pull/71).
 
+## Laporan UAS (TAIDA)
 
-- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
-- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
-- [Showcase dan Hasil](03-showcase.qmd)
-- [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper TAIDA — Dari Jawaban ke Pemahaman](paper.qmd)
+- [Slide 5 menit — Dari Jawaban ke Pemahaman](slides.qmd)
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
